@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyWebSite</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" />
+    <link rel="stylesheet" type="text/css" href="../../static/css/index.css" />
+</head>
+<body>
+    <div id="topDiv">
+        <div style="width: 1345px; min-height: 50px; background-color: white;">
+            <button id="topbutton">Join as Design Expert</button>
+            <button id="topbutton">Patner with us</button>
+            <button id="topbutton" style="float: right; margin-right: 4%;">Log In</button>
+            <button id="topbutton" style="float: right;">Contact Us</button>
+        </div>
+        <hr style="border: 0.5px solid rgb(238, 221, 221);height: 0.001%;">
+        <div class="memberregistration" id="defaultDiv">
+            <button id="topbutton" style="float: left;">Hi</button>
+            <button id="redbtns" style="float: right; margin-right: 4%;">Get Free Estimate</button>
+            <button id="topbutton" style="float: right;margin-right: 4%;">Other</button>
+            <button id="topbutton" style="float: right;">Living Room</button>
+            <button id="topbutton" style="float: right;">Bedroom</button>
+            <button id="topbutton" style="float: right;">Modular Kitchen</button>
+            <button id="topbutton" style="float: right;">Design Gallary</button>
+            <hr style="border: 0.5px solid rgb(238, 221, 221);height: 0.001%; width: 100%;">
+        </div>
+    </div>
+    <div id="creatextraspace">
+        <p>Hello this is ashish</p>
+    </div>
+    <script>
+        var element = window.document.getElementById("defaultDiv");
+        window.addEventListener('scroll', (event) => {
+            element.style.top = "0px";
+            element.style.position = "fixed";
+            console.log(element.offsetTop);
+        });
+    </script>
+</body>
+</html>
